@@ -1,0 +1,11 @@
+__pycache__/
+data/
+service-account.json
+*.pyc
+node_modules/
+.next/
+out/
+coverage/
+.vercel/
+.env
+.env*.local
